@@ -37,7 +37,8 @@ A customizable "3rd Party" menu for LuCI that lets you add links to local servic
 
 4. Open LuCI in your browser. You should see a **3rd Party** menu.
 
-## Using the Menu Editor
+<details>
+<summary><h2>Using the Menu Editor</h2></summary>
 
 Navigate to **3rd Party > Menu Edit** in LuCI.
 
@@ -67,7 +68,10 @@ Navigate to **3rd Party > Menu Edit** in LuCI.
 
 After changes, the interface restarts automatically.
 
-## Configuration File
+</details>
+
+<details>
+<summary><h2>Configuration File</h2></summary>
 
 Menu entries are stored in `/etc/thirdparty_menu.conf`:
 
@@ -79,7 +83,10 @@ pgp|PGP Tools|80|/pgp/|1
 
 You can edit this file manually. The Menu Editor reads and writes to this file.
 
-## Repository Structure
+</details>
+
+<details>
+<summary><h2>Repository Structure</h2></summary>
 
 ```
 OpenWrt-Extra-Menu/
@@ -94,7 +101,10 @@ OpenWrt-Extra-Menu/
         └── medit.htm           # Menu editor page
 ```
 
-## Uninstall
+</details>
+
+<details>
+<summary><h2>Uninstall</h2></summary>
 
 ```sh
 rm -f /usr/lib/lua/luci/controller/thirdparty.lua
@@ -105,6 +115,8 @@ rm -rf /tmp/luci-modulecache/*
 /etc/init.d/rpcd restart
 /etc/init.d/uhttpd restart
 ```
+
+</details>
 
 ## License
 
